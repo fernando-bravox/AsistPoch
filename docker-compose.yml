@@ -1,0 +1,41 @@
+version: '3'
+services:
+  client:
+    build:
+      context: ./client  # Ruta de tu cliente React
+    ports:
+      - "3000:3000"
+    depends_on:
+      - server
+    environment:
+      - REACT_APP_API_URL=http://server:5000
+
+  server:
+    build:
+      context: ./server  # Ruta de tu servidor Node.js
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+    environment:
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_USER=root
+      - DB_PASS=root
+      - DB_NAME=asispoch
+    volumes:
+      - ./server:/app
+
+  db:
+    image: mysql:5.7
+    container_name: asispoch_db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: asispoch
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
