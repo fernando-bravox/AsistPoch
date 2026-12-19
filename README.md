@@ -1,14 +1,14 @@
 # AsistPoch · Class attendance
 
-[Live demo](https://fernando-bravox.github.io/fernando-bravox/asist.html) · [Portfolio](https://fernando-bravox.github.io/fernando-bravox/) · [Interactive source](showcase/index.html)
+[Open application](https://fernando-bravox.github.io/fernando-bravox/asist.html) · [Portfolio](https://fernando-bravox.github.io/fernando-bravox/) · [Interactive source](showcase/index.html)
 
-Manage a class roster, record attendance by date and export a session for review.
+Manage students by course, record daily attendance and export the register. Removing a student also removes their marks for that course after confirmation.
 
 ![AsistPoch web interface](showcase/preview.jpg)
 
 ## English
 
-Open `showcase/index.html` directly in a browser. Use EN or ES to change languages. This standalone web edition uses fictional data and stores changes locally. The original React client and Express server are separate. The web demo uses manual attendance and does not access cameras.
+Open `showcase/index.html` directly in a browser. Use EN or ES to change languages. This standalone web edition uses fictional data and stores changes locally. The original React client and Express server are separate. The web application uses manual attendance and does not access cameras.
 
 ## Español
 
