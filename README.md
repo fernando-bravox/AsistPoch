@@ -1,3 +1,21 @@
+# AsistPoch · Class attendance
+
+[Live demo](https://fernando-bravox.github.io/fernando-bravox/asist.html) · [Portfolio](https://fernando-bravox.github.io/fernando-bravox/) · [Interactive source](showcase/index.html)
+
+Manage a class roster, record attendance by date and export a session for review.
+
+![AsistPoch web interface](showcase/preview.jpg)
+
+## English
+
+Open `showcase/index.html` directly in a browser. Use EN or ES to change languages. This standalone web edition uses fictional data and stores changes locally. The original React client and Express server are separate. The web demo uses manual attendance and does not access cameras.
+
+## Español
+
+Gestiona estudiantes, registra la asistencia por fecha y exporta el reporte de cada clase. Abre `showcase/index.html` en el navegador. La demo web utiliza datos ficticios, conserva los cambios en el dispositivo y funciona sin conexión al servidor original.
+
+---
+
 # Sistema de Asistencia (App informativa) + API (Servidor)
 Esta solución está hecha 100% en JavaScript e incluye:
 - **Servidor (Node + Express)**: autenticación, roles, materias, horarios, matrícula, asistencias, exportación a Excel y endpoint para eventos de cámara.
