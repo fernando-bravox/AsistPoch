@@ -6,6 +6,16 @@ Manage students by course, record daily attendance and export the register. Remo
 
 ![AsistPoch web interface](showcase/preview.jpg)
 
+## Workspace navigation
+
+**Overview** · Attendance · Students · Gradebook · Class calendar · Attendance report
+
+**Resumen** · Asistencia · Estudiantes · Calificaciones · Calendario · Informe de asistencia
+
+Open a report row to schedule a follow-up. Search and filter the report before exporting CSV. The calendar and gradebook records are saved with the active account and workspace. Guest changes last only for the current visit.
+
+Entra desde el portafolio o usa el servidor SQLite para ver las seis secciones. El archivo HTML sin sesión mantiene la vista principal.
+
 ## Run AsistPoch with accounts and SQLite
 
 [Download this repository as a ZIP](https://github.com/fernando-bravox/AsistPoch/archive/refs/heads/main.zip). Extract it, open a terminal at the repository root and use Node.js 24. This edition uses built-in Node modules and the bundled browser client.

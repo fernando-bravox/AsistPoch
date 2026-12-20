@@ -2,7 +2,8 @@
   "id": "asist",
   "port": 4104,
   "keys": [
-    "portfolio.asist.v2"
+    "portfolio.asist.v2",
+    "sections"
   ],
   "cover": "../showcase/preview.jpg",
   "app": "../showcase/index.html"
