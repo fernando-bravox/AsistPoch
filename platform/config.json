@@ -1,0 +1,9 @@
+{
+  "id": "asist",
+  "port": 4104,
+  "keys": [
+    "portfolio.asist.v2"
+  ],
+  "cover": "../showcase/preview.jpg",
+  "app": "../showcase/index.html"
+}
